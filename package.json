@@ -58,7 +58,7 @@
     "jest-mock-proxy": "^3.1.2",
     "mermaid": "^10.9.4",
     "@mermaid-js/mermaid-cli": "^11.4.2",
-    "serve": "^14.2.0",
+    "serve": "^14.2.8",
     "ts-jest": "^29.0.5",
     "ts-node-dev": "^2.0.0",
     "typedoc": "^0.23.26",
